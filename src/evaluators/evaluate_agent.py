@@ -35,7 +35,7 @@ dataset_name          = "trail-guide-evaluation-dataset"
 dataset_version       = "1"
 
 # The script writes a plain-text summary here when it finishes.
-# This file is committed to the branch so the GitHub Actions workflow
+# This file is committed to the branch so the GitHub Actions workflow -
 # can read it and post results as a PR comment — no re-running needed.
 RESULTS_FILE = Path("evaluation_results.txt")
 
