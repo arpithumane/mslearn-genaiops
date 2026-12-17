@@ -9,8 +9,8 @@ from azure.ai.projects.models import PromptAgentDefinition
 load_dotenv()
 
 # Read instructions from prompt file
-# Using v3 Instructions for now
-prompt_file = Path(__file__).parent / 'prompts' / 'v3_instructions.txt'
+# Switching gears to v4
+prompt_file = Path(__file__).parent / 'prompts' / 'v4_optimized_concise.txt'
 with open(prompt_file, 'r') as f:
     instructions = f.read().strip()
 
